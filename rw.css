@@ -1,0 +1,66 @@
+.side-bar{
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    left: 0;
+    top:0;
+    bottom: 0;
+    width: 80px;
+    background-color: rgb(34, 87, 34);
+    align-items: center;
+}
+
+.rw-logo-img{
+    width: 80px;
+    height: 90px;
+}
+
+.side-bar-button{
+    text-align: center;
+    margin: 2px 5px;
+    font-size: 12px;
+    background-color: rgb(34, 87, 34);
+    border: solid rgb(34, 87, 34);
+    color: white;
+    cursor: pointer;
+}
+
+.side-bar-logo-img{
+    width: 25px;
+}
+
+#togglePurchasing{
+    display: none;
+}
+
+.purchasing{
+    position: fixed; 
+    top: 0; 
+    bottom: 0; 
+    left: 80px; 
+    width: 0; 
+    overflow: hidden; 
+    background: white; 
+    transition: width 0.3s ease; 
+    flex-shrink: 0; 
+    display: flex; 
+    flex-direction: column;
+}
+
+#togglePurchasing:checked ~ .content-section .purchasing{
+    width: 200px;
+    padding: 10px;
+}
+
+.purchasing-menu-bar{
+    margin: 5px 0px ;
+    border: solid white;
+    background-color: white;
+    text-align: left;
+    cursor: pointer;
+}
+
+.content-section{
+    flex: 1;
+    padding: 10px;
+}
